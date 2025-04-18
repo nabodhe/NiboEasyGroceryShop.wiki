@@ -1,10 +1,12 @@
-Task 
+Tasks 
 Overview 
+
 Implement a full stack e-commerce application which handles: 
 • Displaying a list of groceries fetched from the server 
 • Allowing user to add products to the basket 
 • Providing user with the checkout functionality 
-Requirements 
+
+Functional Requirements 
 • List of groceries displayed, which also gives an option to enter quantity and add items to the 
 basket 
 • Checkout screen where user also has an option, to buy a loyalty membership which costs £5 
