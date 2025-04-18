@@ -1,4 +1,4 @@
-EasyGroceries/
+NiboEasyGroceries/
 ├── services/
 │   ├── auth-service/
 │   │   ├── src/
