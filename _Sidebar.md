@@ -1,0 +1,12 @@
+**Table of contents**  
+- [Startpage](Home) 
+- Functionality
+	- [Application functionality](Application%20functionality)  
+	- [Domain Description](Domain%20description)
+- Solution
+	- [Solution Architecture](Solution%20Architecture)  
+	- [Solution folder structure](Solution%20folder-structure)
+	- [Technology used](Technology%20used)
+- Running the application
+	- [Prerequisites](Prerequisites)  
+- Repository
